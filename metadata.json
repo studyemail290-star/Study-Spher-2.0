@@ -1,0 +1,8 @@
+{
+  "name": "StudySphere",
+  "description": "Offline-first AI-powered study companion with local subjects, quizzes, Pomodoro timer, smart notes, tasks, calendar, analytics, and optional user-provided Gemini AI tutoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
